@@ -1,0 +1,15 @@
+# Testado com Python 3.11/3.12. As versões mínimas abaixo cobrem as funções usadas
+# (SIFT e DIS no OpenCV, circuitos e `mcry` no Qiskit, simulador Aer).
+numpy>=1.24
+matplotlib>=3.7
+opencv-python>=4.8
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Parte quântica (testado com qiskit 2.6.3 e qiskit-aer 0.18.4)
+qiskit>=1.2
+qiskit-aer>=0.15
+pylatexenc>=2.10   # desenho dos circuitos (draw("mpl"/"latex"))
+
+# Para abrir os notebooks localmente (no Google Colab não é necessário)
+jupyterlab>=4.0

@@ -1,0 +1,9 @@
+# Dados e imagens de terceiros
+data/
+quadro*.png
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
