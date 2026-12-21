@@ -1,4 +1,4 @@
-# Jogo dos 7 erros: visão computacional clássica vs. algoritmo quântico
+# Jogo dos erros: visão computacional clássica vs. algoritmo quântico
 
 Estudo de **visão computacional** sobre a identificação de diferenças entre duas imagens, com duas abordagens:
 
