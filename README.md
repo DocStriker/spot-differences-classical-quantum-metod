@@ -18,15 +18,13 @@ O objetivo é entender o que cada algoritmo faz, em imagens pequenas e em imagen
 
 ## Resultados
 
-![Resultado: círculos nas diferenças](images/resultado_classico.png)
+![Resultado: círculos nas diferenças](images/differences_circled.png)
 
 | Cenário | Clássico | Quântico (FRQI + swap test) |
 |---|---|---|
 | Quadro 8×8 (2 diferenças) | Encontra as 2 diferenças (diferença absoluta) | Encontra as 2, com blocos 2×2 |
 | Quadrinho 882×540 (6 diferenças) | Encontra as 6 e circula cada uma | Localiza as regiões por blocos de 24×24 |
 | Foto de papel impresso (7 diferenças) | Encontra as 7 (com detector de nuvens e 1 descarte manual) | Inviável: ruído da foto e custo de carregar a imagem |
-
-> Confira os números acima com a saída do seu notebook antes de publicar.
 
 **Conclusão principal:** a abordagem clássica é mais simples, mais rápida e mais precisa. A quântica funciona como exercício didático em imagens digitais já alinhadas, mas **não tem vantagem**: só *carregar* a imagem no estado quântico já custa uma operação por pixel, e o ruído de amostragem (*shot noise*) exige milhares de execuções por bloco.
 
@@ -76,7 +74,17 @@ Os dados **não estão no repositório**, porque as imagens pertencem a terceiro
 │   ├── spot_diff_class_quant_part_1_revisado.ipynb
 │   └── spot_diff_class_quant_part_2_revisado.ipynb
 └── images/
-    └── resultado_classico.png
+    ├── diff_heatmap.png
+    ├── diff_mask.png
+    ├── differences_circled.png
+    ├── differences_circled_quantum.png
+    ├── jogo7erros.jpg
+    ├── jogo7erros_circulado.jpg
+    ├── original.png
+    ├── panel_1.png
+    ├── panel_2.png
+    ├── quadro1.png
+    └── quadro2.png
 ```
 
 ## Tecnologias
