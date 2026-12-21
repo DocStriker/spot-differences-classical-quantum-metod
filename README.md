@@ -13,8 +13,8 @@ O objetivo é entender o que cada algoritmo faz, em imagens pequenas e em imagen
 
 | # | Notebook | O que faz | Colab |
 |---|----------|-----------|-------|
-| 1 | [`01_diferencas_8x8_classico_quantico.ipynb`](notebooks/01_diferencas_8x8_classico_quantico.ipynb) | Imagem de 8×8 pixels criada à mão. Mostra cada operação passo a passo, com as contas feitas em pixels reais, e a versão quântica (FRQI + swap test) com análise de custo. | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)]https://colab.research.google.com/drive/1zuO9m9iB5RS6DUu0aK_PN1Qt1lrzYG6r?usp=sharing) |
-| 2 | [`02_diferencas_imagem_real_e_foto.ipynb`](notebooks/02_diferencas_imagem_real_e_foto.ipynb) | Imagem real (quadrinho baixado de um site, 882×540) e foto escaneada de um "Jogo dos 7 erros" impresso. Pipeline completo, detector de nuvens, validação humana e a parte quântica aplicada ao quadrinho. | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uV25ev7w1ybIMlFZBrXC5kgnH4SzYFdm?usp=sharing) |
+| 1 | [`spot_diff_class_quant_part_1_revisado.ipynb`](notebooks/spot_diff_class_quant_part_1_revisado.ipynb) | Imagem de 8×8 pixels criada à mão. Mostra cada operação passo a passo, com as contas feitas em pixels reais, e a versão quântica (FRQI + swap test) com análise de custo. | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1zuO9m9iB5RS6DUu0aK_PN1Qt1lrzYG6r?usp=sharing) |
+| 2 | [`spot_diff_class_quant_part_2_revisado.ipynb`](notebooks/spot_diff_class_quant_part_2_revisado.ipynb) | Imagem real (quadrinho baixado de um site, 882×540) e foto escaneada de um "Jogo dos 7 erros" impresso. Pipeline completo, detector de nuvens, validação humana e a parte quântica aplicada ao quadrinho. | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uV25ev7w1ybIMlFZBrXC5kgnH4SzYFdm?usp=sharing) |
 
 ## Resultados
 
@@ -51,8 +51,8 @@ O objetivo é entender o que cada algoritmo faz, em imagens pequenas e em imagen
 
 **Localmente:**
 ```bash
-git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-cd SEU_REPOSITORIO
+git clone https://github.com/DocStriker/spot-differences-classical-quantum-metod.git
+cd spot-differences-classical-quantum-metod
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -63,7 +63,7 @@ jupyter lab
 Os dados **não estão no repositório**, porque as imagens pertencem a terceiros:
 - **Notebook 1:** a imagem 8×8 é gerada por código, sem arquivos externos.
 - **Notebook 2, Parte 1:** o quadrinho é baixado automaticamente do site Sly Lock Fox (`data/original/`).
-- **Notebook 2, Parte 2:** é preciso fornecer a foto de um "Jogo dos 7 erros" em `data/original/jogo7erros.jpg`. No Colab, o notebook abre uma caixa de upload. A foto usada no estudo foi digitalizada com o CamScanner.
+- **Notebook 2, Parte 2:** é preciso fornecer a foto de um "Jogo dos 7 erros" em `data/original/jogo7erros.jpg`. No Colab, o notebook abre uma caixa de upload. A foto usada no estudo foi digitalizada com o CamScanner e se encontra na pasta raíz do repositório.
 
 ## Estrutura do repositório
 ```
@@ -73,8 +73,8 @@ Os dados **não estão no repositório**, porque as imagens pertencem a terceiro
 ├── .gitignore
 ├── qiskit_spotdiff.jpg 
 ├── notebooks/
-│   ├── 01_diferencas_8x8_classico_quantico.ipynb
-│   └── 02_diferencas_imagem_real_e_foto.ipynb
+│   ├── spot_diff_class_quant_part_1_revisado.ipynb
+│   └── spot_diff_class_quant_part_2_revisado.ipynb
 └── images/
     └── resultado_classico.png
 ```
