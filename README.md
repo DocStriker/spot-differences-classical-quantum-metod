@@ -19,6 +19,7 @@ O objetivo é entender o que cada algoritmo faz, em imagens pequenas e em imagen
 ## Resultados
 
 ![Resultado: círculos nas diferenças](images/differences_circled.png)
+![Resultado: círculos nas diferenças](images/jogo7erros_circulado.jpg)
 
 | Cenário | Clássico | Quântico (FRQI + swap test) |
 |---|---|---|
